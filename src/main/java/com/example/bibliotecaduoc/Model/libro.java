@@ -1,38 +1,20 @@
 package com.example.bibliotecaduoc.Model;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
 
 public class libro {
-    private String titulo;
-    private String autor;
-    private int anioPublicacion;
+
     
-    public libro(String titulo, String autor, int anioPublicacion) {
-        this.titulo = titulo;
-        this.autor = autor;
-        this.anioPublicacion = anioPublicacion;
-    }
+    private String titulo;
+    private String isdn;
+    private String editorial;
+    private String autor;
+    private int fechaPublicacion;
 
-    public String getTitulo() {
-        return titulo;
-    }
-
-    public void setTitulo(String titulo) {
-        this.titulo = titulo;
-    }
-
-    public String getAutor() {
-        return autor;
-    }
-
-    public void setAutor(String autor) {
-        this.autor = autor;
-    }
-
-    public int getAnioPublicacion() {
-        return anioPublicacion;
-    }
-
-    public void setAnioPublicacion(int anioPublicacion) {
-        this.anioPublicacion = anioPublicacion;
-    }
 
 }
