@@ -9,7 +9,7 @@ import lombok.NoArgsConstructor;
 
 public class libro {
 
-    
+    private int id;
     private String titulo;
     private String isdn;
     private String editorial;
